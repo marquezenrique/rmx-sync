@@ -10,7 +10,7 @@
     "frontendDist": "../dist"
   },
   "app": {
-    "windows": [{ "title": "RMX Sync", "width": 900, "height": 620, "minWidth": 720, "minHeight": 520 }],
+    "windows": [{ "title": "RMX Sync", "width": 920, "height": 900, "minWidth": 760, "minHeight": 600 }],
     "security": { "csp": null }
   },
   "bundle": {

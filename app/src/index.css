@@ -35,3 +35,16 @@ select { max-width: 340px; }
 .metrics .stat b { font-size: 15px; }
 .check, .slider { display:flex; align-items:center; gap: 8px; font-size: 13px; color: var(--dim); }
 .slider input { width: 160px; padding: 0; }
+.grid2 { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+.field { display:flex; flex-direction:column; gap: 6px; font-size: 12px; color: var(--dim); }
+.field select { max-width: none; width: 100%; }
+.meter { width: 120px; height: 8px; border-radius: 4px; background: #1f1f26; overflow: hidden; border: 1px solid var(--line); }
+.meter div { height: 100%; background: var(--ok); transition: width .1s linear; }
+.sync { display:flex; flex-wrap: wrap; gap: 18px; align-items: center; margin-bottom: 12px; }
+.stat.big b { font-size: 28px; }
+button.primary { background: var(--red); border-color: var(--red); color: #fff; font-weight: 700; }
+.plot .axis { stroke: #4a4a58; stroke-width: 1; }
+.plot .band { stroke: #2e2e38; stroke-dasharray: 3 3; }
+.plot circle { fill: var(--fg); }
+.dim { color: var(--dim); } .small { font-size: 12px; }
+.hint.dim { color: var(--dim); }
