@@ -1,0 +1,41 @@
+name: build
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+          - os: macos-latest   # Apple Silicon
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Rust
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      - name: Testes do engine
+        working-directory: engine
+        run: cargo test --release
+      - name: Self-test do Link (2 peers)
+        working-directory: engine
+        run: cargo run --release --bin rmx-cli -- selftest
+      - name: Build do app
+        working-directory: app
+        run: |
+          npm ci
+          npx tauri build
+      - uses: actions/upload-artifact@v7
+        with:
+          name: rmx-sync-${{ matrix.os }}
+          path: |
+            app/src-tauri/target/release/bundle/nsis/*.exe
+            app/src-tauri/target/release/bundle/msi/*.msi
+            app/src-tauri/target/release/bundle/dmg/*.dmg
+            engine/target/release/rmx-cli*

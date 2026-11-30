@@ -1,0 +1,7430 @@
+{
+ "source": "RMX ABLETON 5.0.als",
+ "live_version": "Ableton Live 12.3.5",
+ "global_quantization_enum": 9,
+ "xpad": {
+  "hits": [
+   {
+    "file": "Samples/Imported/KICK RMX 1000-1.wav",
+    "sample_rate": 44100,
+    "start": 0,
+    "end": 82686,
+    "volume_db": 0.5699999928,
+    "transpose": 0.0,
+    "env_attack_ms": 0.1000000015,
+    "env_decay_ms": 300.0,
+    "env_sustain": 1.0,
+    "env_release_ms": 60000.0,
+    "playback_mode": 1,
+    "note": 36,
+    "choke_group": 0,
+    "name": "kick"
+   },
+   {
+    "file": "Samples/Imported/SNARE RMX 1000-1.wav",
+    "sample_rate": 44100,
+    "start": 0,
+    "end": 82686,
+    "volume_db": 0.5699999928,
+    "transpose": 0.0,
+    "env_attack_ms": 0.1000000015,
+    "env_decay_ms": 300.0,
+    "env_sustain": 1.0,
+    "env_release_ms": 60000.0,
+    "playback_mode": 1,
+    "note": 37,
+    "choke_group": 0,
+    "name": "snare"
+   },
+   {
+    "file": "Samples/Imported/CLAP RMX 1000-1.wav",
+    "sample_rate": 44100,
+    "start": 0,
+    "end": 82686,
+    "volume_db": 0.5699999928,
+    "transpose": 0.0,
+    "env_attack_ms": 0.1000000015,
+    "env_decay_ms": 300.0,
+    "env_sustain": 1.0,
+    "env_release_ms": 60000.0,
+    "playback_mode": 1,
+    "note": 38,
+    "choke_group": 0,
+    "name": "clap"
+   },
+   {
+    "file": "Samples/Imported/HI HAT RMX 1000-1.wav",
+    "sample_rate": 44100,
+    "start": 0,
+    "end": 82686,
+    "volume_db": 0.5699999928,
+    "transpose": 0.0,
+    "env_attack_ms": 0.1000000015,
+    "env_decay_ms": 300.0,
+    "env_sustain": 1.0,
+    "env_release_ms": 60000.0,
+    "playback_mode": 1,
+    "note": 39,
+    "choke_group": 0,
+    "name": "hihat"
+   }
+  ],
+  "hits_track_volume": {
+   "value": 0.0003162277571,
+   "midi": {
+    "is_note": false,
+    "channel": 13,
+    "number": 1,
+    "macro_mapped": false,
+    "range": [
+     0.0003162277571,
+     1.0
+    ]
+   }
+  },
+  "roll_instruments": [
+   {
+    "selector": 0,
+    "rsmpl_macro_value": 62.0,
+    "chain_selector_range": [
+     0.0,
+     100.0
+    ],
+    "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+    "slices": [
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 78823,
+      "end": 110684,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       0,
+       0
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 110685,
+      "end": 133116,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       1,
+       1
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 133117,
+      "end": 155132,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       2,
+       2
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 155133,
+      "end": 177404,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       3,
+       3
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 177405,
+      "end": 199420,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       4,
+       4
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 199421,
+      "end": 221692,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       5,
+       5
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 221693,
+      "end": 243705,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       6,
+       6
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 243706,
+      "end": 265977,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       7,
+       7
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 265978,
+      "end": 287993,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       8,
+       8
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 287994,
+      "end": 310265,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       9,
+       9
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 310266,
+      "end": 332278,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       10,
+       10
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 332279,
+      "end": 354552,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       11,
+       11
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 354553,
+      "end": 376824,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       12,
+       12
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 376825,
+      "end": 398840,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       13,
+       13
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 398841,
+      "end": 421112,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       14,
+       14
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 421113,
+      "end": 443128,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       15,
+       15
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 443129,
+      "end": 465415,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       16,
+       16
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 465416,
+      "end": 487430,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       17,
+       17
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 487431,
+      "end": 509703,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       18,
+       18
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 509704,
+      "end": 531704,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       19,
+       19
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 531705,
+      "end": 553976,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       20,
+       20
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 553977,
+      "end": 575992,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       21,
+       21
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 575993,
+      "end": 598264,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       22,
+       22
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 598265,
+      "end": 620294,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       23,
+       23
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 620295,
+      "end": 642566,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       24,
+       24
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 642567,
+      "end": 664838,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       25,
+       25
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 664839,
+      "end": 686854,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       26,
+       26
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 686855,
+      "end": 709126,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       27,
+       27
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 709127,
+      "end": 731142,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       28,
+       28
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 731143,
+      "end": 753414,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       29,
+       29
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 753415,
+      "end": 775429,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       30,
+       30
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 775430,
+      "end": 797702,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       31,
+       31
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 797703,
+      "end": 819718,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       32,
+       32
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 819719,
+      "end": 841989,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       33,
+       33
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 841990,
+      "end": 864006,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       34,
+       34
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 864007,
+      "end": 886278,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       35,
+       35
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 886279,
+      "end": 908279,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       36,
+       36
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 908280,
+      "end": 930551,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       37,
+       37
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 930552,
+      "end": 952837,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       38,
+       38
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 952838,
+      "end": 974852,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       39,
+       39
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 974853,
+      "end": 997125,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       40,
+       40
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 997126,
+      "end": 1019141,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       41,
+       41
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1019142,
+      "end": 1041412,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       42,
+       42
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1041413,
+      "end": 1063429,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       43,
+       43
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1063430,
+      "end": 1085701,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       44,
+       44
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1085702,
+      "end": 1107717,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       45,
+       45
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1107718,
+      "end": 1129989,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       46,
+       46
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1129990,
+      "end": 1152005,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       47,
+       47
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1152006,
+      "end": 1174277,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       48,
+       48
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1174278,
+      "end": 1196293,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       49,
+       49
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1196294,
+      "end": 1218565,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       50,
+       50
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1218566,
+      "end": 1240837,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       51,
+       51
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1240838,
+      "end": 1262853,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       52,
+       52
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1262854,
+      "end": 1285125,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       53,
+       53
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1285126,
+      "end": 1307141,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       54,
+       54
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1307142,
+      "end": 1329413,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       55,
+       55
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1329414,
+      "end": 1351429,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       56,
+       56
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1351430,
+      "end": 1373686,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       57,
+       57
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1373687,
+      "end": 1395702,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       58,
+       58
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1395703,
+      "end": 1417974,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       59,
+       59
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1417975,
+      "end": 1439990,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       60,
+       60
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1439991,
+      "end": 1462262,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       61,
+       61
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1462263,
+      "end": 1484278,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       62,
+       62
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1484279,
+      "end": 1506550,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       63,
+       63
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1506551,
+      "end": 1528822,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       64,
+       64
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1528823,
+      "end": 1550838,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       65,
+       65
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1550839,
+      "end": 1573109,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       66,
+       66
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1573110,
+      "end": 1595125,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       67,
+       67
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1595126,
+      "end": 1617412,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       68,
+       68
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1617413,
+      "end": 1639417,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       69,
+       69
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1639418,
+      "end": 1661690,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       70,
+       70
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1661691,
+      "end": 1683706,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       71,
+       71
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1683707,
+      "end": 1705978,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       72,
+       72
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1705979,
+      "end": 1727994,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       73,
+       73
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1727995,
+      "end": 1750266,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       74,
+       75
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1750267,
+      "end": 1772282,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       76,
+       77
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1772283,
+      "end": 1794553,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       78,
+       79
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1794554,
+      "end": 1816826,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       80,
+       81
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1816827,
+      "end": 1838842,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       82,
+       83
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1838843,
+      "end": 1861114,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       84,
+       85
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1861115,
+      "end": 1883130,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       86,
+       87
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1883131,
+      "end": 1905402,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       88,
+       89
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1905403,
+      "end": 1927417,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       90,
+       91
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1927418,
+      "end": 1949690,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       92,
+       93
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1949691,
+      "end": 1971706,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       94,
+       95
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1971707,
+      "end": 1993978,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       96,
+       97
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 1993979,
+      "end": 2015994,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       98,
+       99
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2015995,
+      "end": 2038266,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       100,
+       101
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2038267,
+      "end": 2060282,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       102,
+       103
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2060283,
+      "end": 2082553,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       104,
+       105
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2082554,
+      "end": 2104826,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       106,
+       107
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2104827,
+      "end": 2126842,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       108,
+       109
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2126843,
+      "end": 2149114,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       110,
+       111
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2149115,
+      "end": 2171130,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       112,
+       113
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2171131,
+      "end": 2193402,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       114,
+       115
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2193403,
+      "end": 2215418,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       116,
+       117
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2215419,
+      "end": 2237690,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       118,
+       119
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2237691,
+      "end": 2259706,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       120,
+       121
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2259707,
+      "end": 2281978,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       122,
+       123
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2281979,
+      "end": 2303994,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       124,
+       125
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES [2026-09-14 232127].aif",
+      "sample_rate": 48000,
+      "start": 2303995,
+      "end": 2658461,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       126,
+       127
+      ]
+     }
+    ],
+    "name": "snare"
+   },
+   {
+    "selector": 1,
+    "rsmpl_macro_value": 64.0,
+    "chain_selector_range": [
+     0.0,
+     100.0
+    ],
+    "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+    "slices": [
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 230647,
+      "end": 265772,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       0,
+       0
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 265773,
+      "end": 288204,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       1,
+       1
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 288205,
+      "end": 310220,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       2,
+       2
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 310221,
+      "end": 332492,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       3,
+       3
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 332493,
+      "end": 354508,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       4,
+       4
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 354509,
+      "end": 376780,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       5,
+       5
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 376781,
+      "end": 398796,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       6,
+       6
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 398797,
+      "end": 421068,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       7,
+       7
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 421069,
+      "end": 443084,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       8,
+       8
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 443085,
+      "end": 465356,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       9,
+       9
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 465357,
+      "end": 487371,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       10,
+       10
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 487372,
+      "end": 509644,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       11,
+       11
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 509645,
+      "end": 531915,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       12,
+       12
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 531916,
+      "end": 553931,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       13,
+       13
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 553932,
+      "end": 576203,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       14,
+       14
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 576204,
+      "end": 598219,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       15,
+       15
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 598220,
+      "end": 620491,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       16,
+       16
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 620492,
+      "end": 642507,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       17,
+       17
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 642508,
+      "end": 664779,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       18,
+       18
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 664780,
+      "end": 686795,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       19,
+       19
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 686796,
+      "end": 709067,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       20,
+       20
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 709068,
+      "end": 731083,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       21,
+       21
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 731084,
+      "end": 753354,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       22,
+       22
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 753355,
+      "end": 775370,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       23,
+       23
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 775371,
+      "end": 797641,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       24,
+       24
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 797642,
+      "end": 819914,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       25,
+       25
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 819915,
+      "end": 841929,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       26,
+       26
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 841930,
+      "end": 864201,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       27,
+       27
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 864202,
+      "end": 886217,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       28,
+       28
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 886218,
+      "end": 908489,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       29,
+       29
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 908490,
+      "end": 930504,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       30,
+       30
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 930505,
+      "end": 952776,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       31,
+       31
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 952777,
+      "end": 974792,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       32,
+       32
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 974793,
+      "end": 997064,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       33,
+       33
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 997065,
+      "end": 1019079,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       34,
+       34
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1019080,
+      "end": 1041350,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       35,
+       35
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1041351,
+      "end": 1063367,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       36,
+       36
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1063368,
+      "end": 1085639,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       37,
+       37
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1085640,
+      "end": 1107911,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       38,
+       38
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1107912,
+      "end": 1129926,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       39,
+       39
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1129927,
+      "end": 1152198,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       40,
+       40
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1152199,
+      "end": 1174214,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       41,
+       41
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1174215,
+      "end": 1196486,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       42,
+       42
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1196487,
+      "end": 1218502,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       43,
+       43
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1218503,
+      "end": 1240773,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       44,
+       44
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1240774,
+      "end": 1262789,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       45,
+       45
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1262790,
+      "end": 1285061,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       46,
+       46
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1285062,
+      "end": 1307077,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       47,
+       47
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1307078,
+      "end": 1329349,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       48,
+       48
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1329350,
+      "end": 1351365,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       49,
+       49
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1351366,
+      "end": 1373637,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       50,
+       50
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1373638,
+      "end": 1395909,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       51,
+       51
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1395910,
+      "end": 1417925,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       52,
+       52
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1417926,
+      "end": 1440197,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       53,
+       53
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1440198,
+      "end": 1462212,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       54,
+       54
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1462213,
+      "end": 1484484,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       55,
+       55
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1484485,
+      "end": 1506500,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       56,
+       56
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1506501,
+      "end": 1528772,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       57,
+       57
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1528773,
+      "end": 1550788,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       58,
+       58
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1550789,
+      "end": 1573059,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       59,
+       59
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1573060,
+      "end": 1595075,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       60,
+       60
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1595076,
+      "end": 1617347,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       61,
+       61
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1617348,
+      "end": 1639363,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       62,
+       62
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1639364,
+      "end": 1661634,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       63,
+       63
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1661635,
+      "end": 1683906,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       64,
+       64
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1683907,
+      "end": 1705922,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       65,
+       65
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1705923,
+      "end": 1728194,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       66,
+       66
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1728195,
+      "end": 1750210,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       67,
+       67
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1750211,
+      "end": 1772482,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       68,
+       68
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1772483,
+      "end": 1794498,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       69,
+       69
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1794499,
+      "end": 1816769,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       70,
+       70
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1816770,
+      "end": 1838785,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       71,
+       71
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1838786,
+      "end": 1861057,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       72,
+       72
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1861058,
+      "end": 1883073,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       73,
+       73
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1883074,
+      "end": 1905345,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       74,
+       75
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1905346,
+      "end": 1927360,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       76,
+       77
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1927361,
+      "end": 1949632,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       78,
+       79
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1949633,
+      "end": 1971903,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       80,
+       81
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1971904,
+      "end": 1993920,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       82,
+       83
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 1993921,
+      "end": 2016192,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       84,
+       85
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2016193,
+      "end": 2038208,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       86,
+       87
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2038209,
+      "end": 2060480,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       88,
+       89
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2060481,
+      "end": 2082496,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       90,
+       91
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2082497,
+      "end": 2104768,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       92,
+       93
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2104769,
+      "end": 2126783,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       94,
+       95
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2126784,
+      "end": 2149055,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       96,
+       97
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2149056,
+      "end": 2171071,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       98,
+       99
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2171072,
+      "end": 2193343,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       100,
+       101
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2193344,
+      "end": 2215359,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       102,
+       103
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2215360,
+      "end": 2237631,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       104,
+       105
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2237632,
+      "end": 2259903,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       106,
+       107
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2259904,
+      "end": 2281919,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       108,
+       109
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2281920,
+      "end": 2304191,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       110,
+       111
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2304192,
+      "end": 2326206,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       112,
+       113
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2326207,
+      "end": 2348478,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       114,
+       115
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2348479,
+      "end": 2370494,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       116,
+       117
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2370495,
+      "end": 2392766,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       118,
+       119
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2392767,
+      "end": 2414782,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       120,
+       121
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2414783,
+      "end": 2437054,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       122,
+       123
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2437055,
+      "end": 2459070,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       124,
+       125
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 2 [2026-09-14 233603].aif",
+      "sample_rate": 48000,
+      "start": 2459071,
+      "end": 2569846,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       126,
+       127
+      ]
+     }
+    ],
+    "name": "kick"
+   },
+   {
+    "selector": 2,
+    "rsmpl_macro_value": 66.0,
+    "chain_selector_range": [
+     0.0,
+     100.0
+    ],
+    "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+    "slices": [
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 581039,
+      "end": 607251,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       0,
+       0
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 607252,
+      "end": 629523,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       1,
+       1
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 629524,
+      "end": 651539,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       2,
+       2
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 651540,
+      "end": 673811,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       3,
+       3
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 673812,
+      "end": 695827,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       4,
+       4
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 695828,
+      "end": 718099,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       5,
+       5
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 718100,
+      "end": 740115,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       6,
+       6
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 740116,
+      "end": 762387,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       7,
+       7
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 762388,
+      "end": 784403,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       8,
+       8
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 784404,
+      "end": 806675,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       9,
+       9
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 806676,
+      "end": 828691,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       10,
+       10
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 828692,
+      "end": 850963,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       11,
+       11
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 850964,
+      "end": 873235,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       12,
+       12
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 873236,
+      "end": 895251,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       13,
+       13
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 895252,
+      "end": 917523,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       14,
+       14
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 917524,
+      "end": 939539,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       15,
+       15
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 939540,
+      "end": 961811,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       16,
+       16
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 961812,
+      "end": 983826,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       17,
+       17
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 983827,
+      "end": 1006099,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       18,
+       18
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1006100,
+      "end": 1028115,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       19,
+       19
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1028116,
+      "end": 1050387,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       20,
+       20
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1050388,
+      "end": 1072403,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       21,
+       21
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1072404,
+      "end": 1094675,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       22,
+       22
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1094676,
+      "end": 1116691,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       23,
+       23
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1116692,
+      "end": 1138963,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       24,
+       24
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1138964,
+      "end": 1161235,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       25,
+       25
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1161236,
+      "end": 1183251,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       26,
+       26
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1183252,
+      "end": 1205523,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       27,
+       27
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1205524,
+      "end": 1227539,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       28,
+       28
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1227540,
+      "end": 1249811,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       29,
+       29
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1249812,
+      "end": 1271827,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       30,
+       30
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1271828,
+      "end": 1294099,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       31,
+       31
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1294100,
+      "end": 1316115,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       32,
+       32
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1316116,
+      "end": 1338387,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       33,
+       33
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1338388,
+      "end": 1360403,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       34,
+       34
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1360404,
+      "end": 1382675,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       35,
+       35
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1382676,
+      "end": 1404691,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       36,
+       36
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1404692,
+      "end": 1426963,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       37,
+       37
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1426964,
+      "end": 1449235,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       38,
+       38
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1449236,
+      "end": 1471251,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       39,
+       39
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1471252,
+      "end": 1493523,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       40,
+       40
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1493524,
+      "end": 1515539,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       41,
+       41
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1515540,
+      "end": 1537811,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       42,
+       42
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1537812,
+      "end": 1559827,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       43,
+       43
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1559828,
+      "end": 1582099,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       44,
+       44
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1582100,
+      "end": 1604115,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       45,
+       45
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1604116,
+      "end": 1626387,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       46,
+       46
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1626388,
+      "end": 1648402,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       47,
+       47
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1648403,
+      "end": 1670675,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       48,
+       48
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1670676,
+      "end": 1692691,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       49,
+       49
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1692692,
+      "end": 1714963,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       50,
+       50
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1714964,
+      "end": 1737235,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       51,
+       51
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1737236,
+      "end": 1759251,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       52,
+       52
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1759252,
+      "end": 1781523,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       53,
+       53
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1781524,
+      "end": 1803538,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       54,
+       54
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1803539,
+      "end": 1825811,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       55,
+       55
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1825812,
+      "end": 1847827,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       56,
+       56
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1847828,
+      "end": 1870099,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       57,
+       57
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1870100,
+      "end": 1892115,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       58,
+       58
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1892116,
+      "end": 1914387,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       59,
+       59
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1914388,
+      "end": 1936402,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       60,
+       60
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1936403,
+      "end": 1958675,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       61,
+       61
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1958676,
+      "end": 1980691,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       62,
+       62
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 1980692,
+      "end": 2002963,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       63,
+       63
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2002964,
+      "end": 2025235,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       64,
+       64
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2025236,
+      "end": 2047251,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       65,
+       65
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2047252,
+      "end": 2069523,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       66,
+       66
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2069524,
+      "end": 2091538,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       67,
+       67
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2091539,
+      "end": 2113811,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       68,
+       68
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2113812,
+      "end": 2135827,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       69,
+       69
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2135828,
+      "end": 2158099,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       70,
+       70
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2158100,
+      "end": 2180115,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       71,
+       71
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2180116,
+      "end": 2202387,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       72,
+       72
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2202388,
+      "end": 2224403,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       73,
+       73
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2224404,
+      "end": 2246675,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       74,
+       75
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2246676,
+      "end": 2268691,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       76,
+       77
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2268692,
+      "end": 2290963,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       78,
+       79
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2290964,
+      "end": 2313235,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       80,
+       81
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2313236,
+      "end": 2335251,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       82,
+       83
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2335252,
+      "end": 2357523,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       84,
+       85
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2357524,
+      "end": 2379539,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       86,
+       87
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2379540,
+      "end": 2401811,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       88,
+       89
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2401812,
+      "end": 2423827,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       90,
+       91
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2423828,
+      "end": 2446099,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       92,
+       93
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2446100,
+      "end": 2468115,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       94,
+       95
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2468116,
+      "end": 2490387,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       96,
+       97
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2490388,
+      "end": 2512403,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       98,
+       99
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2512404,
+      "end": 2534675,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       100,
+       101
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2534676,
+      "end": 2556691,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       102,
+       103
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2556692,
+      "end": 2578963,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       104,
+       105
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2578964,
+      "end": 2601235,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       106,
+       107
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2601236,
+      "end": 2623251,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       108,
+       109
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2623252,
+      "end": 2645523,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       110,
+       111
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2645524,
+      "end": 2667539,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       112,
+       113
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2667540,
+      "end": 2689811,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       114,
+       115
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2689812,
+      "end": 2711827,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       116,
+       117
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2711828,
+      "end": 2734099,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       118,
+       119
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2734100,
+      "end": 2756115,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       120,
+       121
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2756116,
+      "end": 2778387,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       122,
+       123
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2778388,
+      "end": 2800403,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       124,
+       125
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 5 [2026-09-14 234851].aif",
+      "sample_rate": 48000,
+      "start": 2800404,
+      "end": 2920867,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       126,
+       127
+      ]
+     }
+    ],
+    "name": "hihat"
+   },
+   {
+    "selector": 3,
+    "rsmpl_macro_value": 0.0,
+    "chain_selector_range": [
+     0.0,
+     100.0
+    ],
+    "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+    "slices": [
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 73543,
+      "end": 110662,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       0,
+       0
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 110663,
+      "end": 133094,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       1,
+       1
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 133095,
+      "end": 155110,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       2,
+       2
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 155111,
+      "end": 177382,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       3,
+       3
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 177383,
+      "end": 199398,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       4,
+       4
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 199399,
+      "end": 221670,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       5,
+       5
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 221671,
+      "end": 243686,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       6,
+       6
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 243687,
+      "end": 265958,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       7,
+       7
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 265959,
+      "end": 287974,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       8,
+       8
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 287975,
+      "end": 310246,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       9,
+       9
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 310247,
+      "end": 332262,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       10,
+       10
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 332263,
+      "end": 354534,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       11,
+       11
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 354535,
+      "end": 376806,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       12,
+       12
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 376807,
+      "end": 398822,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       13,
+       13
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 398823,
+      "end": 421094,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       14,
+       14
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 421095,
+      "end": 443110,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       15,
+       15
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 443111,
+      "end": 465382,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       16,
+       16
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 465383,
+      "end": 487398,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       17,
+       17
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 487399,
+      "end": 509670,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       18,
+       18
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 509671,
+      "end": 531686,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       19,
+       19
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 531687,
+      "end": 553958,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       20,
+       20
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 553959,
+      "end": 575974,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       21,
+       21
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 575975,
+      "end": 598246,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       22,
+       22
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 598247,
+      "end": 620262,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       23,
+       23
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 620263,
+      "end": 642534,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       24,
+       24
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 642535,
+      "end": 664806,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       25,
+       25
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 664807,
+      "end": 686822,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       26,
+       26
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 686823,
+      "end": 709094,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       27,
+       27
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 709095,
+      "end": 731110,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       28,
+       28
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 731111,
+      "end": 753382,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       29,
+       29
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 753383,
+      "end": 775398,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       30,
+       30
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 775399,
+      "end": 797670,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       31,
+       31
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 797671,
+      "end": 819686,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       32,
+       32
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 819687,
+      "end": 841958,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       33,
+       33
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 841959,
+      "end": 863974,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       34,
+       34
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 863975,
+      "end": 886246,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       35,
+       35
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 886247,
+      "end": 908261,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       36,
+       36
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 908262,
+      "end": 930534,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       37,
+       37
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 930535,
+      "end": 952806,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       38,
+       38
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 952807,
+      "end": 974821,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       39,
+       39
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 974822,
+      "end": 997094,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       40,
+       40
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 997095,
+      "end": 1019110,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       41,
+       41
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1019111,
+      "end": 1041381,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       42,
+       42
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1041382,
+      "end": 1063398,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       43,
+       43
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1063399,
+      "end": 1085670,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       44,
+       44
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1085671,
+      "end": 1107686,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       45,
+       45
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1107687,
+      "end": 1129958,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       46,
+       46
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1129959,
+      "end": 1151974,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       47,
+       47
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1151975,
+      "end": 1174246,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       48,
+       48
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1174247,
+      "end": 1196262,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       49,
+       49
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1196263,
+      "end": 1218534,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       50,
+       50
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1218535,
+      "end": 1240806,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       51,
+       51
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1240807,
+      "end": 1262822,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       52,
+       52
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1262823,
+      "end": 1285094,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       53,
+       53
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1285095,
+      "end": 1307110,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       54,
+       54
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1307111,
+      "end": 1329382,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       55,
+       55
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1329383,
+      "end": 1351398,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       56,
+       56
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1351399,
+      "end": 1373670,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       57,
+       57
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1373671,
+      "end": 1395686,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       58,
+       58
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1395687,
+      "end": 1417958,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       59,
+       59
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1417959,
+      "end": 1439974,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       60,
+       60
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1439975,
+      "end": 1462246,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       61,
+       61
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1462247,
+      "end": 1484262,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       62,
+       62
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1484263,
+      "end": 1506534,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       63,
+       63
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1506535,
+      "end": 1528806,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       64,
+       64
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1528807,
+      "end": 1550822,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       65,
+       65
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1550823,
+      "end": 1573094,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       66,
+       66
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1573095,
+      "end": 1595110,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       67,
+       67
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1595111,
+      "end": 1617382,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       68,
+       68
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1617383,
+      "end": 1639398,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       69,
+       69
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1639399,
+      "end": 1661670,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       70,
+       70
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1661671,
+      "end": 1683686,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       71,
+       71
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1683687,
+      "end": 1705958,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       72,
+       72
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1705959,
+      "end": 1727974,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       73,
+       73
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1727975,
+      "end": 1750246,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       74,
+       75
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1750247,
+      "end": 1772262,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       76,
+       77
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1772263,
+      "end": 1794533,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       78,
+       79
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1794534,
+      "end": 1816806,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       80,
+       81
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1816807,
+      "end": 1838822,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       82,
+       83
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1838823,
+      "end": 1861094,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       84,
+       85
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1861095,
+      "end": 1883110,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       86,
+       87
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1883111,
+      "end": 1905382,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       88,
+       89
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1905383,
+      "end": 1927398,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       90,
+       91
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1927399,
+      "end": 1949670,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       92,
+       93
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1949671,
+      "end": 1971686,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       94,
+       95
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1971687,
+      "end": 1993958,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       96,
+       97
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 1993959,
+      "end": 2015974,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       98,
+       99
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2015975,
+      "end": 2038246,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       100,
+       101
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2038247,
+      "end": 2060262,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       102,
+       103
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2060263,
+      "end": 2082533,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       104,
+       105
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2082534,
+      "end": 2104806,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       106,
+       107
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2104807,
+      "end": 2126822,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       108,
+       109
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2126823,
+      "end": 2149094,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       110,
+       111
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2149095,
+      "end": 2171110,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       112,
+       113
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2171111,
+      "end": 2193382,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       114,
+       115
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2193383,
+      "end": 2215398,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       116,
+       117
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2215399,
+      "end": 2237670,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       118,
+       119
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2237671,
+      "end": 2259686,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       120,
+       121
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2259687,
+      "end": 2281958,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       122,
+       123
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2281959,
+      "end": 2303974,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       124,
+       125
+      ]
+     },
+     {
+      "file": "Samples/Processed/Consolidate/PRINT SAMPLES 4 [2026-09-14 234527].aif",
+      "sample_rate": 48000,
+      "start": 2303975,
+      "end": 2658461,
+      "volume_db": -12.0,
+      "transpose": 0.0,
+      "env_attack_ms": 0.1000000015,
+      "env_decay_ms": 600.0,
+      "env_sustain": 1.0,
+      "env_release_ms": 50.0,
+      "playback_mode": 0,
+      "selector": [
+       126,
+       127
+      ]
+     }
+    ],
+    "name": "clap"
+   }
+  ],
+  "roll_pitch_macro": {
+   "name": "PITCH",
+   "value": 59.0,
+   "midi": {
+    "is_note": false,
+    "channel": 1,
+    "number": 71,
+    "macro_mapped": false,
+    "range": [
+     0.0,
+     127.0
+    ]
+   }
+  },
+  "roll_instrument_selector": {
+   "value": 0.0,
+   "midi": {
+    "is_note": true,
+    "channel": 10,
+    "number": 36,
+    "macro_mapped": false,
+    "range": [
+     0.0,
+     3.0
+    ]
+   }
+  },
+  "roll_track_volume": {
+   "value": 0.0003162277571,
+   "midi": {
+    "is_note": false,
+    "channel": 1,
+    "number": 70,
+    "macro_mapped": false,
+    "range": [
+     0.0003162277571,
+     1.0
+    ]
+   }
+  },
+  "roll_clips": [
+   {
+    "name": "1/1",
+    "launch_mode": 0,
+    "launch_quantization": 0,
+    "loop_beats": [
+     0.0,
+     4.0
+    ],
+    "step_beats": 1.0,
+    "notes": 4,
+    "note_key": 60,
+    "midi": {
+     "is_note": true,
+     "channel": 10,
+     "number": 40,
+     "macro_mapped": false,
+     "range": [
+      null,
+      null
+     ]
+    }
+   },
+   {
+    "name": "1/2",
+    "launch_mode": 0,
+    "launch_quantization": 0,
+    "loop_beats": [
+     0.0,
+     4.0
+    ],
+    "step_beats": 0.5,
+    "notes": 8,
+    "note_key": 60,
+    "midi": {
+     "is_note": true,
+     "channel": 10,
+     "number": 41,
+     "macro_mapped": false,
+     "range": [
+      null,
+      null
+     ]
+    }
+   },
+   {
+    "name": "1/4",
+    "launch_mode": 0,
+    "launch_quantization": 0,
+    "loop_beats": [
+     0.0,
+     4.0
+    ],
+    "step_beats": 0.25,
+    "notes": 16,
+    "note_key": 60,
+    "midi": {
+     "is_note": true,
+     "channel": 10,
+     "number": 42,
+     "macro_mapped": false,
+     "range": [
+      null,
+      null
+     ]
+    }
+   },
+   {
+    "name": "1/8",
+    "launch_mode": 0,
+    "launch_quantization": 0,
+    "loop_beats": [
+     0.0,
+     4.0
+    ],
+    "step_beats": 0.125,
+    "notes": 32,
+    "note_key": 60,
+    "midi": {
+     "is_note": true,
+     "channel": 10,
+     "number": 43,
+     "macro_mapped": false,
+     "range": [
+      null,
+      null
+     ]
+    }
+   }
+  ]
+ },
+ "noise": {
+  "track_volume": 1.0,
+  "racks": [
+   {
+    "macro_name": "NOISE",
+    "midi": {
+     "is_note": false,
+     "channel": 1,
+     "number": 74,
+     "macro_mapped": false,
+     "range": [
+      0.0,
+      127.0
+     ]
+    },
+    "chain": [
+     "AutoFilter",
+     "Eq8",
+     "StereoGain",
+     "AutoFilter",
+     "StereoGain",
+     "Echo"
+    ],
+    "mappings": [
+     {
+      "device": "Eq8",
+      "param": "GlobalGain",
+      "manual": -12.0,
+      "range": [
+       -12.0,
+       11.6000004
+      ]
+     },
+     {
+      "device": "Eq8",
+      "param": "Freq",
+      "manual": 30.0,
+      "range": [
+       17.2000008,
+       4085.71167
+      ]
+     },
+     {
+      "device": "Eq8",
+      "param": "Q",
+      "manual": 0.7071067095,
+      "range": [
+       1.86000001,
+       2.36999989
+      ]
+     },
+     {
+      "device": "Eq8",
+      "param": "Freq",
+      "manual": 999.999817,
+      "range": [
+       17.2000008,
+       4085.71167
+      ]
+     },
+     {
+      "device": "Eq8",
+      "param": "Q",
+      "manual": 0.7071067095,
+      "range": [
+       1.86000001,
+       2.36999989
+      ]
+     },
+     {
+      "device": "StereoGain",
+      "param": "Gain",
+      "manual": 1.0,
+      "range": [
+       0.0,
+       0.3890451491
+      ]
+     }
+    ]
+   },
+   {
+    "macro_name": "TREMOLO",
+    "midi": {
+     "is_note": false,
+     "channel": 1,
+     "number": 75,
+     "macro_mapped": false,
+     "range": [
+      0.0,
+      127.0
+     ]
+    },
+    "chain": [
+     "AutoPan"
+    ],
+    "mappings": [
+     {
+      "device": "AutoPan",
+      "param": "Frequency",
+      "manual": 1.00000012,
+      "range": [
+       0.05000000075,
+       29.6000004
+      ]
+     },
+     {
+      "device": "AutoPan",
+      "param": "Phase",
+      "manual": 0.0,
+      "range": [
+       0.0,
+       360.0
+      ]
+     },
+     {
+      "device": "AutoPan",
+      "param": "LfoAmount",
+      "manual": 0.6666666865,
+      "range": [
+       0.0,
+       0.9449999928
+      ]
+     }
+    ],
+    "autopan": {
+     "Type": "0",
+     "Frequency": "1.00000012",
+     "RateType": "0",
+     "BeatRate": "6",
+     "StereoMode": "0",
+     "Spin": "0",
+     "Phase": "0",
+     "Offset": "0",
+     "IsOn": "true",
+     "Quantize": "false",
+     "BeatQuantize": "0",
+     "NoiseWidth": "0.5",
+     "LfoAmount": "0.6666666865",
+     "LfoInvert": "false",
+     "LfoShape": "0"
+    }
+   }
+  ],
+  "devices_after_racks": [],
+  "clip": {
+   "name": "NOISE FX",
+   "file": "Samples/Recorded/4-Audio 0001 [2026-02-25 202946].aif",
+   "loop_beats": [
+    3.4848000957375955,
+    52.652800064518814
+   ],
+   "gain_linear": 15.8489332,
+   "warp_markers": [
+    [
+     0.0,
+     3.4848000957375955
+    ],
+    [
+     0.01488095238095238,
+     3.5160500957375955
+    ]
+   ]
+  }
+ },
+ "revolo": {
+  "track_volume": 0.1584893167,
+  "racks": [
+   {
+    "macro_name": "WHITE REVOLO",
+    "midi": {
+     "is_note": false,
+     "channel": 1,
+     "number": 76,
+     "macro_mapped": false,
+     "range": [
+      0.0,
+      127.0
+     ]
+    },
+    "chain": [
+     "StereoGain",
+     "Reverb"
+    ],
+    "mappings": [
+     {
+      "device": "StereoGain",
+      "param": "Gain",
+      "manual": 1.0,
+      "range": [
+       0.0,
+       56.2341309
+      ]
+     }
+    ],
+    "reverb": {
+     "DecayTime": 9812.13672,
+     "PreDelay": 2.5,
+     "RoomSize": 100.0,
+     "MixDirect": 0.706349194,
+     "MixDiffuse": 1.0,
+     "MixReflect": 1.0,
+     "ShelfHiFreq": 4500.0,
+     "ShelfHiGain": 0.6999999881
+    }
+   },
+   {
+    "macro_name": "TREMOLO",
+    "midi": {
+     "is_note": false,
+     "channel": 1,
+     "number": 77,
+     "macro_mapped": false,
+     "range": [
+      0.0,
+      127.0
+     ]
+    },
+    "chain": [
+     "AutoPan"
+    ],
+    "mappings": [
+     {
+      "device": "AutoPan",
+      "param": "Frequency",
+      "manual": 1.00000012,
+      "range": [
+       0.05000000075,
+       29.6000004
+      ]
+     },
+     {
+      "device": "AutoPan",
+      "param": "Phase",
+      "manual": 0.0,
+      "range": [
+       0.0,
+       360.0
+      ]
+     },
+     {
+      "device": "AutoPan",
+      "param": "LfoAmount",
+      "manual": 0.6666666865,
+      "range": [
+       0.0,
+       0.9449999928
+      ]
+     }
+    ],
+    "autopan": {
+     "Type": "0",
+     "Frequency": "1.00000012",
+     "RateType": "0",
+     "BeatRate": "6",
+     "StereoMode": "0",
+     "Spin": "0",
+     "Phase": "0",
+     "Offset": "0",
+     "IsOn": "true",
+     "Quantize": "false",
+     "BeatQuantize": "0",
+     "NoiseWidth": "0.5",
+     "LfoAmount": "0.6666666865",
+     "LfoInvert": "false",
+     "LfoShape": "0"
+    }
+   }
+  ],
+  "devices_after_racks": [
+   "Eq8",
+   "Limiter"
+  ],
+  "clip": {
+   "name": "NOISE REVO",
+   "file": "Samples/Imported/noise.aif",
+   "loop_beats": [
+    6.0,
+    19.0
+   ],
+   "gain_linear": 1.0,
+   "warp_markers": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     14.101333333333333,
+     32.0
+    ],
+    [
+     14.115104166666667,
+     32.03125
+    ]
+   ]
+  }
+ }
+}
