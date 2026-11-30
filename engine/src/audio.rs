@@ -251,6 +251,7 @@ struct OutRt {
     params: Arc<Params>,
     stats: Arc<Stats>,
     pass: Option<(DriftReader, Arc<InputClock>, f64)>,
+    last_click_beat: f64,
     #[cfg(test)]
     test_log: Vec<(u64, f64)>,
     #[cfg(test)]
@@ -306,18 +307,25 @@ impl OutRt {
         let frames = clock.frames;
         self.link.capture_audio_session_state(&mut self.session);
 
-        // batida inteira dentro deste buffer -> frame exato do click
+        // Próxima batida inteira ainda não tocada que cai antes do fim deste buffer.
+        // Guardar a última batida tocada evita perder/duplicar batidas que caem
+        // exatamente na fronteira entre dois buffers.
         let b0 = self.session.beat_at_time(clock.first_frame_us as i64, QUANTUM);
         let b1 = self.session.beat_at_time(clock.end_us() as i64, QUANTUM);
         let mut trig_frame: isize = -1;
         let mut trig_accent = false;
-        let next_int = b0.ceil();
+        let mut next_int = self.last_click_beat + 1.0;
+        // primeira vez, ou a timeline pulou (tempo/fase mudou): recomeça na próxima batida
+        if !next_int.is_finite() || next_int < b0 - 1.0 || next_int > b1 + 8.0 {
+            next_int = b0.ceil();
+        }
         if next_int < b1 {
             let t = self.session.time_at_beat(next_int, QUANTUM) as f64;
-            let f = clock.frame_at(t).round();
-            if (0.0..frames as f64).contains(&f) {
+            let f = clock.frame_at(t).ceil().max(0.0);
+            if f < frames as f64 {
                 trig_frame = f as isize;
                 trig_accent = next_int.rem_euclid(QUANTUM) == 0.0;
+                self.last_click_beat = next_int;
             }
         }
 
@@ -689,6 +697,7 @@ fn build_all(
         params,
         stats: stats.clone(),
         pass,
+        last_click_beat: f64::NEG_INFINITY,
         #[cfg(test)]
         test_log: Vec::new(),
         #[cfg(test)]
@@ -767,6 +776,7 @@ mod tests {
             params,
             stats: Arc::new(Stats::default()),
             pass: None,
+            last_click_beat: f64::NEG_INFINITY,
             test_log: Vec::new(),
             test_frames: 0,
         }
@@ -790,11 +800,12 @@ mod tests {
     /// nas bordas dos buffers, com vários tamanhos de buffer.
     #[test]
     fn click_lands_on_exact_frame_across_buffers() {
-        for &buf in &[64usize, 128, 256, 441, 512, 1024] {
-            let link = Arc::new(AblLink::new(127.0));
+        for (n, &buf) in [64usize, 128, 256, 441, 512, 1024].iter().cycle().take(60).enumerate() {
+            let link = Arc::new(AblLink::new(127.0 + n as f64 * 0.37));
             let sr = 48_000.0;
             let mut rt = out_rt(&link, sr, 0);
-            let t0 = link.clock_micros() as f64 + 10_000.0;
+            // posições iniciais variadas, inclusive frações de frame
+            let t0 = link.clock_micros() as f64 + 10_000.0 + n as f64 * 3_333.3;
             run(&mut rt, t0, buf, 5.0);
             let mut st = SessionState::new();
             link.capture_app_session_state(&mut st);
@@ -803,7 +814,9 @@ mod tests {
             assert_eq!(rt.test_log.len(), (b_last.floor() - b_first + 1.0) as usize, "buf {buf}");
             for (frame, beat) in &rt.test_log {
                 let want = (st.time_at_beat(*beat, QUANTUM) as f64 - t0) * sr / 1e6;
-                assert!((*frame as f64 - want).abs() <= 1.0, "buf {buf} batida {beat}");
+                // o click sai no 1º frame em ou depois do instante exato: erro em [0, 1) frame
+                let e = *frame as f64 - want;
+                assert!((-1e-6..1.0 + 1e-6).contains(&e), "buf {buf} batida {beat}: {e}");
             }
         }
     }
